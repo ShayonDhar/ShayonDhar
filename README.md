@@ -29,7 +29,7 @@ I'm a final-year BSc Computer Science student at Swansea University, graduating 
 - 🏠 **Recently shipped:** [Aelwyd](https://github.com/ShayonDhar/wales-mortgage-calculator), a full-stack mortgage affordability dashboard for Welsh home buyers
 - 🖥️ **On the side:** running a self-hosted Ubuntu server with Docker and KVM virtual machines
 - 🎓 **Studying:** BSc Computer Science @ Swansea University (final year)
-- ♟️ **Off the keyboard:** 1300 on chess.com and climbing
+- ♟️ **Off the keyboard:** 1500 on chess.com and climbing
 - 💼 **Looking for:** graduate software engineering roles starting September 2027, anywhere in the UK
 
 ---
